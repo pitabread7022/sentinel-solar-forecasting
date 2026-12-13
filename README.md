@@ -4,3 +4,5 @@ Correlate satellite cloud image data with the real actual on the ground measurem
 
 WMS Measurement - 
 https://gml.noaa.gov/aftp/data/radiation/surfrad/realtime/sxf/sxf26346.dat
+
+![WMS day observation](data/sxf26346.dat)
